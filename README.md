@@ -3,7 +3,7 @@
 
 
 
-## Skills
+<!-- ## Skills
 
 **Languages**
 <div align="left">
@@ -48,7 +48,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="50" alt="blender" />
 </div>
 
-###
+### -->
 
 ## What I've done
 - Working as an Ai Engineer @ Fidaris Ai, USA
